@@ -27,6 +27,7 @@ PCB design, debugging, simulation, CI, IoT backends, RF, TinyML, and more.
 
 - [PCB Design & EDA](#triangular_ruler-pcb-design--eda)
 - [Debug Probes & JTAG/SWD](#mag-debug-probes--jtagswd)
+- [Serial and UART Consoles](#serial-and-uart-consoles)
 - [Simulation](#cyclone-simulation)
 - [Logic Analyzers & Signal Tools](#chart_with_upwards_trend-logic-analyzers--signal-tools)
 - [CI / Build / Firmware Testing](#gear-ci--build--firmware-testing)
@@ -68,6 +69,12 @@ PCB design, debugging, simulation, CI, IoT backends, RF, TinyML, and more.
 | [ESP-Prog](https://docs.espressif.com/) | Open-source design files; ~$15 hardware | Espressif JTAG + auto-flash board for ESP-IDF work. |
 | [J-Link EDU / EDU Mini](https://www.segger.com/) | Free for **non-commercial** use only | Real SEGGER hardware/software. Check licensing before commercial use. |
 | [PlatformIO Unified Debugger](https://docs.platformio.org/en/latest/plus/debugging.html) | Free with PlatformIO Core | Debugging across ~20 probes (ST-Link, J-Link, ESP-Prog, Black Magic, etc.) from one interface. |
+
+## Serial and UART Consoles
+
+| Tool | What's Free | Limits / Notes |
+|---|---|---|
+| [SerialSpan](https://github.com/eleree/SerialSpan) | MIT-licensed, self-hosted app. | Browser-based remote serial debugging with host approval. Intended for trusted LAN/VPN; the five-character code is not authentication. WebRTC direct is opportunistic, with server relay fallback. Remote ESP32 flashing is experimental. |
 
 ## :cyclone: Simulation
 
