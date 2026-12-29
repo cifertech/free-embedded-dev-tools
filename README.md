@@ -58,6 +58,7 @@ PCB design, debugging, simulation, CI, IoT backends, RF, TinyML, and more.
 | [Altium CircuitMaker](https://circuitmaker.com/) | Full Altium-engine EDA | Windows-only, cloud-hosted projects, ~5 private projects max. |
 | [LibrePCB](https://librepcb.org/) | Fully free and open | Smaller community than KiCad, but unrestricted. |
 | [Quilter](https://www.quilter.ai/) (AI routing) | Free tier, full routing engine | Add-on for KiCad/Altium/Cadence, not a full EDA suite. Free-tier designs may be used for model training; avoid proprietary designs. |
+| [Embeddronics Gerber Viewer](https://embeddronics.com/tools/gerber-viewer) | View both PCB faces, toggle Gerber and drill layers, and preview solder-mask colors in the browser without signing in. | One unencrypted ZIP up to 20 MiB. 2D visual inspection only. Does not replace DRC or DFM review. |
 
 ## :mag: Debug Probes & JTAG/SWD
 
